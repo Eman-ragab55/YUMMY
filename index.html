@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yummy Meals</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- لو هتضيف CSS بعدين -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    
+    <!-- Side Navigation Menu -->
+    <nav id="side-nav">
+        <ul>
+            <li><a href="#" id="link-search">Search</a></li>
+            <li><a href="#" id="link-categories">Categories</a></li>
+            <li><a href="#" id="link-area">Area</a></li>
+            <li><a href="#" id="link-ingredients">Ingredients</a></li>
+            <li><a href="#" id="link-contact">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <!-- Search Section -->
+        <section id="search-section" class="content-section">
+            <input type="text" id="search-name" placeholder="Search by Meal Name">
+            <input type="text" id="search-letter" placeholder="Search by First Letter" maxlength="1">
+        </section>
+
+        <!-- Categories Section -->
+        <section id="categories-section" class="content-section">
+            <div id="categories-list">
+                <!-- Categories buttons/links هيظهروا هنا ديناميك -->
+            </div>
+        </section>
+
+        <!-- Area Section -->
+        <section id="area-section" class="content-section">
+               <div class="row g-4" id="area-list">
+            <div id="area-list">
+                <!-- Areas buttons/links هيظهروا هنا ديناميك -->
+            </div>
+             </div>
+        </section>
+
+        <section id="ingredients-section" class="content-section">
+            <div id="ingredientList" class="row g-4">
+          
+              <!-- Example Card -->
+              <div class="col-md-3">
+                <div class="ingredient-card">
+                  <i class="fa-solid fa-drumstick-bite"></i>
+                  <h3>Chicken</h3>
+                  <p>
+                    The chicken is a domesticated fowl, one of the most common ingredients.
+                  </p>
+                </div>
+              </div>
+          
+            </div>
+          </section>
+          
+
+        <section id="contact-section" class="content-section">
+            <form id="contact-form">
+                <div class="form-grid">
+                    <input type="text" id="name" placeholder="Your Name">
+                    <input type="email" id="email" placeholder="Your Email">
+                    <input type="text" id="phone" placeholder="Your Phone">
+                    <input type="number" id="age" placeholder="Your Age" min="1">
+                    <input type="password" id="password" placeholder="Password">
+                    <input type="password" id="confirm-password" placeholder="Confirm Password">
+                </div>
+                <button type="submit" id="submit-btn" disabled>Submit</button>
+            </form>
+        </section>
+        
+        <!-- Meals Display Section -->
+        <section id="meals-section" class="content-section">
+            <div id="meals-list">
+                <!-- هنعرض هنا ال 20 meal من API -->
+            </div>
+        </section>
+
+        <!-- Meal Details Section -->
+        <section id="meal-details-section" class="content-section">
+            <h2>Meal Details</h2>
+            <div id="meal-details">
+                <!-- تفاصيل أي وجبة هتظهر هنا -->
+            </div>
+        </section>
+
+    </main>
+      <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- JS file -->
+    <script src="./js/index.js"></script>
+</body>
+</html>
